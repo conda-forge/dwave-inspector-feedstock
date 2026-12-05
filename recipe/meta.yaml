@@ -1,13 +1,13 @@
 {% set name = "dwave-inspector" %}
-{% set version = "0.5.4" %}
+{% set version = "0.5.6" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 605b92363fc8930bf5c3e5637e98e91e45f46274a856cbac74670102694794fb
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: e497c87101a50a75e2a5404a35b990b3e112b71ea0f92014237cc11fd87dbfba
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
