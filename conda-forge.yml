@@ -9,7 +9,7 @@ provider:
   linux_ppc64le: default
 test: native_and_emulated
 bot:
-  inspection: update-grayskull
-  automerge: 'migration'
+  inspection: update
+  automerge: migration
 conda_build:
   pkg_format: '2'
